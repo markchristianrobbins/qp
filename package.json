@@ -1,0 +1,69 @@
+{
+	"name": "qp",
+	"version": "0.0.1",
+	"type": "module",
+	"displayName": "QuickPick",
+	"description": "QuickPick Test",
+	"author": "markrobbins",
+	"publisher": "markrobbins",
+	"engines": {
+		"vscode": "^1.85.0"
+	},
+	"categories": [
+		"Other"
+	],
+	"main": "./dist/extension.cjs",
+	"icon": "icon.jpg",
+	"files": [
+		"./dist/extension.cjs",
+		"icon.jpg",
+		"emoji.jsonc",
+		"types.jsonc",
+		"templates.jsonc",
+		"tags"
+	],
+	"dependencies": {
+		"source-map-support": "^0.5.21"
+	},
+	"devDependencies": {
+		"@types/adm-zip": "^0.5.8",
+		"@types/bun": "^1.3.14",
+		"@types/node": "^20.0.0",
+		"@types/source-map-support": "^0.5.10",
+		"@types/vscode": "^1.85.0",
+		"@vscode/vsce": "^3.6.2",
+		"adm-zip": "^0.5.17",
+		"typescript": "^5.0.0"
+	},
+	"scripts": {
+		"compile": "bun build.js",
+		"watch": "bun build.js --watch",
+		"vscode:prepublish": "bun build.js --production",
+		"package": "vsce package",
+		"install-vsix": "powershell -Command \"Get-Item *.vsix | Select-Object -First 1 | Foreach-Object { code --install-extension $_.FullName }\"",
+		"lint": "bun build.js && node --check dist/extension.cjs",
+		"unzip:latest": "bun unzip-latest.js new-project-sandbox"
+	},
+	"keywords": [
+		"markdown",
+		"specs",
+		"tasks",
+		"features",
+		"wikilink",
+		"docs"
+	],
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/markchristianrobbins/wtdd.git"
+	},
+	"bugs": {
+		"url": "https://github.com/markchristianrobbins/wtdd/issues"
+	},
+	"homepage": "https://github.com/markchristianrobbins/wtdd#readme",
+	"activationEvents": [
+		"onStartupFinished"
+	],
+	"contributes": {
+	}
+}
