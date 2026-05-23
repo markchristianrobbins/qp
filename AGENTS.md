@@ -9,7 +9,7 @@
 - comments in the form of //! {instructions} found in ts code are AI Tasks
 
 ## Project Context
-- **Test Fixtures**: The `test-fixtures` directory is not part of the application code; it is used exclusively for testing purposes and AI interaction.
+- **Test Fixtures**: The `test-fixture` directory is not part of the application code; it is used exclusively for testing purposes and AI interaction.
 
 ## Implementation Guidelines
 - **Encoding Safety**: Preserve UTF-8 encoding and avoid bulk read/write rewrites of `extension.js` (or other icon-heavy files) that can corrupt

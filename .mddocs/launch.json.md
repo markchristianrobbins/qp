@@ -9,7 +9,7 @@
 			"request": "launch",
 			"runtimeExecutable": "${execPath}",
 			"args": [
-				"${workspaceFolder}/test-fixtures",
+				"${workspaceFolder}/test-fixture",
 				"--extensionDevelopmentPath=${workspaceFolder}"
 			],
 			"cwd": "${workspaceFolder}",
@@ -43,7 +43,7 @@ to execute the new test window. This guarantees version consistency.
 ## 📁 Customizing the Test Sandbox
 
 - `"args": [...]`: These are the command-line flags fed directly into your new sandbox instance:
-- `${workspaceFolder}/test-fixtures`: This opens the fresh sandbox window directly inside a dedicated folder named test-fixtures. For a extension
+- `${workspaceFolder}/test-fixture`: This opens the fresh sandbox window directly inside a dedicated folder named `test-fixture`. For a extension
 like yours, this is incredibly useful because you can stock this folder with dummy `.md` files containing test headers and wikilinks to test your
 code without breaking your real project workspace.
   - `--extensionDevelopmentPath=${workspaceFolder}`: Tells the sandbox exactly where your extension code lives on disk. It loads your local

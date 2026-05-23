@@ -55,12 +55,12 @@
 	"license": "MIT",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/markchristianrobbins/wtdd.git"
+		"url": "git+https://github.com/markchristianrobbins/qp.git"
 	},
 	"bugs": {
-		"url": "https://github.com/markchristianrobbins/wtdd/issues"
+		"url": "https://github.com/markchristianrobbins/qp/issues"
 	},
-	"homepage": "https://github.com/markchristianrobbins/wtdd#readme",
+	"homepage": "https://github.com/markchristianrobbins/qp#readme",
 	"activationEvents": [
 		"onStartupFinished"
 	],
