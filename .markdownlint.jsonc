@@ -10,8 +10,9 @@
 	"MD005": true, // Inconsistent indentation for list items at the same level
 	"MD006": true, // Consider starting bulleted lists at the beginning of the line
 	"MD007": {
-		"indent": 2
+		"indent": 1
 	}, // Unordered list indentation (spaces used for nested child nodes)
+	"MD008": false,
 	"MD009": {
 		"br_spaces": 2,
 		"list_item_empty_lines": false,
@@ -25,7 +26,7 @@
 	"MD011": true, // Reversed link syntax
 	"MD012": false, // Multiple consecutive blank lines (limits extra empty lines)
 	"MD013": {
-		"line_length": 160,
+		"line_length": 1160,
 		"heading_line_length": 160,
 		"code_block_line_length": 160,
 		"code_blocks": true,
@@ -49,7 +50,7 @@
 		"front_matter_title": "^\\s*title\\s*[:=]"
 	}, // Top-level heading check structures
 	"MD026": {
-		"punctuation": ".,;:!?"
+		"punctuation": "" // ".,;:!?"
 	}, // Trailing punctuation exclusions in headings
 	"MD027": true, // Multiple spaces after blockquote symbol
 	"MD028": true, // Blank line inside blockquote
@@ -65,7 +66,7 @@
 	"MD031": false, // Fenced code blocks should be surrounded by blank lines
 	"MD032": false, // Lists should be surrounded by blank lines
 	"MD033": {
-		"allowed_elements": []
+		"allowed_elements": ["a"]
 	}, // Inline HTML restrictions configuration
 	"MD034": true, // Bare URL used instead of a markdown format link
 	"MD035": {
@@ -121,5 +122,5 @@
 	"MD055": true, // Table horizontal rules should match structure
 	"MD056": true, // Table column count must match across rows
 	"MD058": true, // Tables should be surrounded by blank lines
-	"MD060": true // Table cell text padding consistency
+	"MD060": false // Table cell text padding consistency
 }

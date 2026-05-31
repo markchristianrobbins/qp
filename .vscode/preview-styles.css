@@ -1,0 +1,20 @@
+/* Force the base background and text color of the preview pane */
+body.vscode-body,
+body.markdown-preview-view {
+	background-color: #1e1e2e !important;
+	color: #cdd6f4 !important;
+}
+
+/* Force markdown links to change colors */
+body.vscode-body a,
+body.vscode-body a code {
+	color: #ff0055 !important;
+	text-decoration: underline !important;
+}
+
+/* Force specific headers */
+body.vscode-body h1,
+body.vscode-body h2 {
+	color: #89b4fa !important;
+	border-bottom: 1px solid #45475a !important;
+}

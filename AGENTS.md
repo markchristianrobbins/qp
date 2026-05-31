@@ -1,4 +1,7 @@
-# Project Instructions
+---
+updated: 2026-05-23T13:00:21-04:00
+---
+# AGENTS
 
 ## File Restrictions
 - Do NOT alter `unzip-latest.js`, `tsconfig.json`, `build.js`, or `.gitignore`.

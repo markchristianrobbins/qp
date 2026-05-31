@@ -1,4 +1,7 @@
-# launch.json.md
+---
+updated: 2026-05-23T18:26:23-04:00
+---
+# launch.json
 ```json
 {
 	"version": "0.2.0",

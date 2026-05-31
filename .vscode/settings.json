@@ -75,5 +75,10 @@
 		"editor.codeActionWidget.foreground": "#cdd6f4",
 		"editor.codeActionWidget.activeBackground": "#f38ba8",
 		"editor.hoverHighlightBackground": "#fab38733"
-	}
+	},
+	"markdown.styles": [
+		"C:/_/qp/.vscode/preview-styles.css"
+	],
+	"editor.glyphMargin": true,
+	"idx.indexFilename": "!🌐index.md"
 }

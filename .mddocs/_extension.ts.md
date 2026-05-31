@@ -1,4 +1,8 @@
-# _extension.ts.md
+---
+updated: 2026-05-23T18:26:23-04:00
+created: 2026-05-23T06:49:04-04:00
+---
+# _extension.ts
 ```js
 // #region _imports
 import * as sourceMapSupport from 'source-map-support';
@@ -128,3 +132,4 @@ export function deactivate() {
 }
 // #endregion _main_entrypoint
 ```
+Testeezzz11ee

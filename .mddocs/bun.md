@@ -1,4 +1,7 @@
-# bun.md
+---
+updated: 2026-05-23T18:26:23-04:00
+---
+# bun
 
 - Bun is an incredibly fast, modern, all-in-one JavaScript and TypeScript toolkit designed as a high-performance drop-in replacement for Node.js. [1, 2]
 Instead of using Google's V8 engine like Node.js and Deno, Bun is built from scratch in the low-level language Zig and runs on Apple's
