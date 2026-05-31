@@ -51,3 +51,28 @@ updated: 2026-05-23T18:26:23-04:00
 	./.vscode\settings.json
 	./.vscode\tasks.json
 	./.vsix\zdotter-0.0.1.vsix
+
+## New Files
+- [ ] ../../../Users/markc/AppData/Roaming/Cursor/User/clumps/ai/_/AILOG.md
+- [ ] .assets/AGENTS.md
+
+
+need a node script that will copy these files
+AGENTS.md
+AILOG.md
+AITASKS.md
+BUILD.md
+CODE.md
+FEATURES.md
+MANUAL.md
+README.md
+SPEC.md
+TESTING.md
+
+from
+
+C:\Users\markc\AppData\Roaming\Cursor\User\clumps\ai\_\
+
+to the working dir, do not overwrite
+and if there are collisions, write a file in the workin dir
+called !!ai-errors.txt describing the collisions
