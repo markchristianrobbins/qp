@@ -62,8 +62,8 @@ It consciously omits "DOM", which is correct because VS Code extensions run in a
 window or document body.
 - "types": ["vscode", "node", "bun"]: This injects type definitions for three distinct runtime spaces:
 - vscode: Essential. It enables autocomplete for your primary API (vscode.window.showInformationMessage, commands, events, etc.).
-  - node: Gives you types for standard server-side APIs (like the file system fs, child processes, and paths).
-  - bun: Indicates your development, building, or test-running environment uses the Bun runtime tools.
+	- node: Gives you types for standard server-side APIs (like the file system fs, child processes, and paths).
+	- bun: Indicates your development, building, or test-running environment uses the Bun runtime tools.
 
 ------------------------------
 ## 🛡️ Safety & Compatibility Rules

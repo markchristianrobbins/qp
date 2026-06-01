@@ -1,4 +1,15 @@
----
-updated: 2026-05-23T09:25:54-04:00
----
-# README.md
+# Read Me
+
+QuickPick Test
+
+## AI Primary Files
+- ▪️[AGENTS.md](AGENTS.md)
+- ▪️[AILOG.md](AILOG.md)
+- ▪️[AITASKS.md](AITASKS.md)
+- ▪️[BUILD.md](BUILD.md)
+- ▪️[CODE.md](CODE.md)
+- ▪️[FEATURES.md](FEATURES.md)
+- ▪️[MANUAL.md](MANUAL.md)
+- 🔸[README.md](README.md)
+- ▪️[SPEC.md](SPEC.md)
+- ▪️[TESTING.md](TESTING.md)

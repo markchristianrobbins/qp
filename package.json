@@ -12,15 +12,22 @@
 	"categories": [
 		"Other"
 	],
-	"main": "./dist/extension.cjs",
+	"main": "dist/extension.cjs",
 	"icon": "icon.jpg",
 	"files": [
-		"./dist/extension.cjs",
+		"dist/extension.cjs",
 		"icon.jpg",
-		"emoji.jsonc",
-		"types.jsonc",
-		"templates.jsonc",
-		"tags"
+		"LICENSE",
+		"README.md",
+		"AGENTS.md",
+		"AILOG.md",
+		"AITASKS.md",
+		"BUILD.md",
+		"CODE.md",
+		"FEATURES.md",
+		"MANUAL.md",
+		"SPEC.md",
+		"TESTING.md"
 	],
 	"dependencies": {
 		"source-map-support": "^0.5.21"
@@ -32,7 +39,6 @@
 		"@types/source-map-support": "^0.5.10",
 		"@types/vscode": "^1.85.0",
 		"@vscode/vsce": "^3.6.2",
-		"adm-zip": "^0.5.17",
 		"typescript": "^5.0.0"
 	},
 	"scripts": {
@@ -55,7 +61,7 @@
 	"license": "MIT",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/markchristianrobbins/qp.git"
+		"url": "https://github.com/markchristianrobbins/qp.git"
 	},
 	"bugs": {
 		"url": "https://github.com/markchristianrobbins/qp/issues"
@@ -64,6 +70,5 @@
 	"activationEvents": [
 		"onStartupFinished"
 	],
-	"contributes": {
-	}
+	"contributes": {}
 }
