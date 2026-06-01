@@ -18,7 +18,6 @@ AI maintains a commit message here which is cleared when the user indicates they
  -->
 ## Commit Message
 ```text
-docs: reverse engineer qp extension and update builder instructions, features, manuals, specifications, and testing matrices
 ```
 
 ## [2026-06-01T04:31:00Z]
