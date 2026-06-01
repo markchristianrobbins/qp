@@ -12,15 +12,14 @@
 - ▪️[SPEC.md](SPEC.md)
 - ▪️[TESTING.md](TESTING.md)
 
-<!--
-template
-## [ ] Incoming tasks from chat
-{ai supplied checkboxed task list tree:}
-- [ ] NEW: Fix the keybindings picker to allow search on detail and description
-	- [ ] NEW: Every command should have its own section with links back to command index table
-		- [ ] NEW: each command section should give extensive explaination and example code on how it works
-		- [ ] NEW: several examples may be required
--->
+## [x] Incoming tasks from chat
+- [x] NEW: Reverse engineer qp (QuickPick) VS Code extension and populate documentation
+	- [x] NEW: Update BUILD.md with build, packaging, and scripts configuration
+	- [x] NEW: Update FEATURES.md with telemetry logging, object serialization, and output drawer control features
+	- [x] NEW: Update MANUAL.md with architecture overview, sequence counters, and serialization routines
+	- [x] NEW: Update SPEC.md with originally requested specifications and implementation details
+	- [x] NEW: Update TESTING.md with test cases of activations, log levels, formatting, and trace elements
+	- [x] NEW: Log modifications in AILOG.md and update status indicators
 
 ## [ ] New Changes
 <!-- template
